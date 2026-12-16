@@ -5,15 +5,29 @@ import { formatFCFA, createSingleProductWhatsAppLink } from '../data/perfumes';
 export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
   const [selectedSize, setSelectedSize] = useState('');
   const [quantity, setQuantity] = useState(1);
+  const [activeVariantIdx, setActiveVariantIdx] = useState(0);
+  const [activeImageIdx, setActiveImageIdx] = useState(0);
 
   useEffect(() => {
     if (perfume) {
       setSelectedSize(perfume.sizes[0]);
       setQuantity(1);
+      setActiveVariantIdx(0);
+      setActiveImageIdx(0);
     }
   }, [perfume?.id]);
 
   if (!perfume) return null;
+
+  const variants = perfume.variants?.length ? perfume.variants : null;
+  const activeVariant = variants ? variants[activeVariantIdx] : null;
+  const gallery = activeVariant?.images?.length
+    ? activeVariant.images
+    : perfume.images?.length
+      ? perfume.images
+      : [activeVariant?.image || perfume.image];
+  const displayImage = gallery[activeImageIdx] || gallery[0] || perfume.image;
+  const displayName = activeVariant ? activeVariant.label : perfume.name;
 
   const activeSize = perfume.sizes.includes(selectedSize) ? selectedSize : perfume.sizes[0];
   const hasSelectableSizes = perfume.sizes.some((size) => size !== 'As pictured');
@@ -23,12 +37,12 @@ export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
 
   const handleAddToCart = () => {
     onAddToCart({
-      id: perfume.id,
-      name: perfume.name,
+      id: activeVariant ? `${perfume.id}-${activeVariantIdx}` : perfume.id,
+      name: displayName,
       brand: perfume.brand,
       collection: perfume.collection,
       collectionLabel: perfume.collectionLabel,
-      image: perfume.image,
+      image: displayImage,
       size: activeSize,
       price: unitPrice,
       quantity: quantity
@@ -37,7 +51,8 @@ export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
   };
 
   const handleDirectWhatsApp = () => {
-    const link = createSingleProductWhatsAppLink(perfume, activeSize, quantity);
+    const orderPerfume = activeVariant ? { ...perfume, name: displayName } : perfume;
+    const link = createSingleProductWhatsAppLink(orderPerfume, activeSize, quantity);
     window.open(link, '_blank', 'noopener,noreferrer');
   };
 
@@ -69,13 +84,34 @@ export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
 
         {/* Scrollable Body */}
         <div className="overflow-y-auto p-5 space-y-4">
-          {/* Image */}
-          <div className="aspect-[4/3] bg-white rounded-xl flex items-center justify-center p-4 overflow-hidden">
-            <img 
-              src={perfume.image} 
-              alt={perfume.name} 
-              className="h-full w-full object-contain"
-            />
+          {/* Image & Gallery Switcher */}
+          <div className="space-y-2.5">
+            <div className="aspect-[4/3] bg-white rounded-xl flex items-center justify-center p-4 overflow-hidden border border-[#f1efe9]">
+              <img 
+                src={displayImage} 
+                alt={perfume.name} 
+                className="h-full w-full object-contain"
+              />
+            </div>
+            {gallery.length > 1 && (
+              <div className="flex items-center justify-center gap-2.5">
+                {gallery.map((imgSrc, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={() => setActiveImageIdx(idx)}
+                    className={`flex items-center gap-1.5 rounded-lg border p-1 pr-2.5 text-[10px] font-medium transition-all ${
+                      activeImageIdx === idx
+                        ? 'border-[#252D61] bg-[#252D61]/5 text-[#252D61]'
+                        : 'border-[#f1efe9] bg-white text-[#858585] hover:border-[#252D61]/30'
+                    }`}
+                  >
+                    <img src={imgSrc} alt="" className="h-7 w-7 rounded object-contain bg-white" />
+                    <span>{idx === 0 ? 'Boîte' : 'Flacon'}</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Details */}
@@ -86,10 +122,46 @@ export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
               </span>
             )}
             <h3 className="font-elgina text-xl font-medium text-[#252D61] mt-0.5">
-              {perfume.name}
+              {displayName}
             </h3>
             {perfume.description && <p className="text-[11.5px] text-[#252D61] mt-1.5 leading-relaxed font-helvetica">{perfume.description}</p>}
           </div>
+
+          {/* Expandable Color / Edition Variants */}
+          {variants && (
+            <div className="bg-[#fcfbf9] rounded-xl p-3.5 border border-[#f1efe9] space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-[10px] uppercase tracking-widest text-[#858585] font-semibold font-elgina">
+                  Couleurs / Éditions ({variants.length})
+                </span>
+                <span className="text-[10px] font-medium text-[#252D61]">{activeVariant?.label}</span>
+              </div>
+              <div className="grid grid-cols-1 gap-1.5">
+                {variants.map((v, idx) => (
+                  <button
+                    key={v.label}
+                    type="button"
+                    onClick={() => {
+                      setActiveVariantIdx(idx);
+                      setActiveImageIdx(0);
+                    }}
+                    className={`flex items-center gap-2.5 rounded-lg border p-2 text-left text-[11px] transition-all ${
+                      activeVariantIdx === idx
+                        ? 'border-[#252D61] bg-white font-semibold text-[#252D61] shadow-xs'
+                        : 'border-[#f1efe9] bg-white/60 text-[#252D61]/75 hover:border-[#252D61]/30'
+                    }`}
+                  >
+                    <span
+                      style={{ backgroundColor: v.color }}
+                      className="h-4 w-4 shrink-0 rounded-full border border-black/15"
+                    />
+                    <img src={v.image} alt="" className="h-8 w-8 shrink-0 rounded object-contain bg-white" />
+                    <span className="flex-1 truncate">{v.label}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Olfactory Notes */}
           {hasNotes && <div className="bg-[#fcfbf9] rounded-xl p-3.5 border border-[#f1efe9] space-y-2 text-[11px]">
@@ -181,7 +253,7 @@ export default function QuickViewModal({ perfume, onClose, onAddToCart }) {
               {quantity > 1 ? `Total (${quantity})` : 'Prix'}
             </span>
             <span className="font-elgina text-base font-bold text-[#252D61]">
-              {formatFCFA(totalPrice)}
+              {unitPrice > 0 ? formatFCFA(totalPrice) : 'Sur demande'}
             </span>
           </div>
 
