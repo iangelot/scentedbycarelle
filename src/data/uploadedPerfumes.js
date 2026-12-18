@@ -3000,49 +3000,6 @@ export const UPLOADED_PERFUMES = [
     "isBestseller": false
   },
   {
-    "id": "oil-pure-seduction",
-    "name": "Pure Seduction (Perfume Oil)",
-    "brand": "Victoria's Secret",
-    "collection": "designer",
-    "collectionLabel": "Perfume Oil",
-    "category": "perfume-oil",
-    "gender": "female",
-    "genderLabel": "Pour Femme",
-    "concentration": "Concentrated Perfume Oil",
-    "price": 2000,
-    "sizes": [
-      "6ml",
-      "10ml",
-      "30ml",
-      "50ml",
-      "100ml"
-    ],
-    "priceOptions": {
-      "6ml": 2000,
-      "10ml": 4000,
-      "30ml": 10000,
-      "50ml": 15000,
-      "100ml": 25000
-    },
-    "image": "/images/catalog/049-perfumeoil.jpg",
-    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
-    "description": "Pure concentrated Pure Seduction oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
-    "topNotes": [
-      "Red Plum",
-      "Melon"
-    ],
-    "heartNotes": [
-      "Freesia"
-    ],
-    "baseNotes": [
-      "Musk"
-    ],
-    "longevity": "12h+ Persistence",
-    "sillage": "Strong & Concentrated",
-    "bestFor": "All-Day Lasting Scent",
-    "isBestseller": false
-  },
-  {
     "id": "oil-212-vip-man",
     "name": "212 VIP Man (Perfume Oil)",
     "brand": "Carolina Herrera",
@@ -4056,51 +4013,6 @@ export const UPLOADED_PERFUMES = [
       "Musk",
       "Cedar",
       "Amber"
-    ],
-    "longevity": "12h+ Persistence",
-    "sillage": "Strong & Concentrated",
-    "bestFor": "All-Day Lasting Scent",
-    "isBestseller": false
-  },
-  {
-    "id": "oil-elope",
-    "name": "Elope (Perfume Oil)",
-    "brand": "Scented by Carelle",
-    "collection": "designer",
-    "collectionLabel": "Perfume Oil",
-    "category": "perfume-oil",
-    "gender": "unisex",
-    "genderLabel": "Unisex",
-    "concentration": "Concentrated Perfume Oil",
-    "price": 2000,
-    "sizes": [
-      "6ml",
-      "10ml",
-      "30ml",
-      "50ml",
-      "100ml"
-    ],
-    "priceOptions": {
-      "6ml": 2000,
-      "10ml": 4000,
-      "30ml": 10000,
-      "50ml": 15000,
-      "100ml": 25000
-    },
-    "image": "/images/catalog/049-perfumeoil.jpg",
-    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
-    "description": "Pure concentrated Elope oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
-    "topNotes": [
-      "Mandarin",
-      "Bergamot"
-    ],
-    "heartNotes": [
-      "Floral Notes",
-      "Spices"
-    ],
-    "baseNotes": [
-      "Cedar",
-      "Woody Notes"
     ],
     "longevity": "12h+ Persistence",
     "sillage": "Strong & Concentrated",
