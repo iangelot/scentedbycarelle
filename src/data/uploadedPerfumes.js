@@ -24,7 +24,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-002-airfreshener",
@@ -51,7 +52,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "catalog-004-allure",
@@ -78,7 +80,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-005-anghambylattafa",
@@ -105,7 +108,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-006-asadbylattafa",
@@ -132,7 +136,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-007-balearollon",
@@ -159,7 +164,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-010-bigcien",
@@ -186,7 +192,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-011-billieeilish",
@@ -213,7 +220,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-012-bodylotion",
@@ -240,7 +248,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-013-bodymist",
@@ -267,7 +276,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-015-bodysprays2",
@@ -294,7 +304,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-016-burberrygoddess",
@@ -321,7 +332,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-017-cardiffusers",
@@ -348,7 +360,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "catalog-018-chloe1",
@@ -375,7 +388,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-020-chocomusk",
@@ -402,7 +416,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-021-ciensg",
@@ -456,7 +471,8 @@ export const UPLOADED_PERFUMES = [
           "/images/new-products/cien-wald-zauber.jpg"
         ]
       }
-    ]
+    ],
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-022-clubdenuit",
@@ -487,7 +503,8 @@ export const UPLOADED_PERFUMES = [
     "images": [
       "/images/new-products/club-de-nuit-women-box.jpg",
       "/images/catalog/022-clubdenuit.jpg"
-    ]
+    ],
+    "category": "perfume"
   },
   {
     "id": "catalog-025-dancer",
@@ -514,7 +531,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-026-dolcegabbana",
@@ -541,7 +559,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-027-eclair",
@@ -568,7 +587,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-028-exposeblanc",
@@ -595,7 +615,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-029-fantasy",
@@ -622,7 +643,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-030-forea",
@@ -649,7 +671,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-031-givenchy",
@@ -676,7 +699,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-032-greedaventus",
@@ -703,7 +727,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-033-gucciguilty",
@@ -730,7 +755,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-034-hugoboss",
@@ -757,7 +783,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-035-invictus",
@@ -784,7 +811,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-036-jimmychoo",
@@ -811,7 +839,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-037-kayali",
@@ -838,7 +867,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-038-khamrahperfume",
@@ -865,7 +895,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-039-lavieestbelle",
@@ -892,7 +923,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-040-lideo",
@@ -919,7 +951,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-042-liquidbrun",
@@ -946,7 +979,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-043-louisvuitton",
@@ -973,7 +1007,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-044-missdior",
@@ -1000,7 +1035,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-045-mosuf",
@@ -1027,7 +1063,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-046-nivea",
@@ -1054,7 +1091,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-047-oudanod",
@@ -1081,7 +1119,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-048-pegasur",
@@ -1108,7 +1147,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-049-perfumeoil",
@@ -1135,7 +1175,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume-oil"
   },
   {
     "id": "catalog-050-poemerouge",
@@ -1162,7 +1203,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-051-polo",
@@ -1189,7 +1231,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-052-prada",
@@ -1216,7 +1259,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-053-pradaparadoxeintense",
@@ -1243,7 +1287,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-054-proudofyou",
@@ -1270,7 +1315,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-055-rolex",
@@ -1297,7 +1343,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-056-sgeel",
@@ -1324,7 +1371,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-059-smartbig",
@@ -1351,7 +1399,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-061-soupline",
@@ -1378,7 +1427,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "catalog-062-strongerwithyou",
@@ -1405,7 +1455,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-064-valentino",
@@ -1432,7 +1483,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-066-valliance",
@@ -1459,7 +1511,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-067-vanillebouquet",
@@ -1486,7 +1539,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-068-victoriassecretbombshell",
@@ -1513,7 +1567,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-069-vintage",
@@ -1540,7 +1595,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "catalog-070-yvessaintlaurent",
@@ -1567,7 +1623,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-eilish-edp",
@@ -1612,7 +1669,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Warm & Enveloping",
     "bestFor": "Evenings, Cozy Days",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-boss-bottled-night",
@@ -1652,7 +1710,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Moderate to Strong",
     "bestFor": "Evening, Night Out",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-good-girl-velvet-fatale",
@@ -1698,7 +1757,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "Evening, Date Night",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-miss-dior-blooming-bouquet",
@@ -1737,7 +1797,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "7h+",
     "sillage": "Soft & Graceful",
     "bestFor": "Daytime, Brunch, Everyday Elegance",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-memories-london",
@@ -1780,7 +1841,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Moderate",
     "bestFor": "Office, Evening Out",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-extremely-unique",
@@ -1823,7 +1885,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Radiant",
     "bestFor": "Sunny Days, Casual Luxury",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-carnal-desire",
@@ -1867,7 +1930,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "12h+",
     "sillage": "Enormous",
     "bestFor": "Evening, Statement Wear",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-givenchy-pour-homme",
@@ -1908,7 +1972,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Moderate",
     "bestFor": "Business, Everyday Signature",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-oxford-classicism",
@@ -1949,7 +2014,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Moderate",
     "bestFor": "Office, Daily Wear",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-intense-golden",
@@ -1992,7 +2058,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "9h+",
     "sillage": "Strong",
     "bestFor": "Evenings, Special Events",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-i-want-choo",
@@ -2032,7 +2099,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "9h+",
     "sillage": "Strong",
     "bestFor": "Parties, Date Night",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-khamrah-qahwa",
@@ -2076,7 +2144,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "12h+",
     "sillage": "Enormous",
     "bestFor": "Evenings, Coffee & Gourmand Lovers",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-amberley-pur-oud",
@@ -2117,7 +2186,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "Formal Events, Evenings",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-marc-jacobs-decadence",
@@ -2160,7 +2230,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "Evening, Glamour",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-suave-edp",
@@ -2201,7 +2272,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "9h+",
     "sillage": "Strong",
     "bestFor": "Daily Signature, Night Out",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-suspenso-pour-homme",
@@ -2245,7 +2317,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Moderate to Strong",
     "bestFor": "Business, Evening",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-versace-eros-edp",
@@ -2290,7 +2363,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "Night Out, Parties, Date Night",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-ysl-black-opium",
@@ -2333,7 +2407,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "Evening, Date Night",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-eclat-de-lune",
@@ -2371,7 +2446,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "8h+",
     "sillage": "Graceful",
     "bestFor": "Daytime, Romantic Evenings",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "perfume"
   },
   {
     "id": "new-rabanne-fame",
@@ -2407,7 +2483,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "9h+",
     "sillage": "Strong",
     "bestFor": "Parties, Statement Wear",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-capsule-bottle-062",
@@ -2434,7 +2511,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Travel, Handbag",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "new-alaa-air-freshener-vanilla",
@@ -2465,7 +2543,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Home & Living Space",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "new-balea-5in1-protection",
@@ -2492,7 +2571,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Daily Care",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "shampoo-body"
   },
   {
     "id": "new-denkmit-scheuermilch",
@@ -2519,7 +2599,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Home Care",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "new-chelibao-car-charger",
@@ -2546,7 +2627,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Car Accessory",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "new-khamrah-collection",
@@ -2609,7 +2691,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "12h+",
     "sillage": "Enormous",
     "bestFor": "Evenings, Luxury Signatures",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-vulcan-collection",
@@ -2672,7 +2755,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "10h+",
     "sillage": "Strong",
     "bestFor": "All-Season Signature",
-    "isBestseller": true
+    "isBestseller": true,
+    "category": "perfume"
   },
   {
     "id": "new-sublime-collection",
@@ -2726,7 +2810,8 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Home & Car",
-    "isBestseller": false
+    "isBestseller": false,
+    "category": "home-accessories"
   },
   {
     "id": "new-balea-bath-collection",
@@ -2777,6 +2862,1435 @@ export const UPLOADED_PERFUMES = [
     "longevity": "",
     "sillage": "",
     "bestFor": "Bath & Body Care",
+    "isBestseller": false,
+    "category": "shampoo-body"
+  },
+  {
+    "id": "oil-strawberry",
+    "name": "Strawberry (Perfume Oil)",
+    "brand": "Scented by Carelle",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-strawberry.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Strawberry oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Strawberry",
+      "Sweet Berry"
+    ],
+    "heartNotes": [
+      "Whipped Cream"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-love-spell",
+    "name": "Love Spell (Perfume Oil)",
+    "brand": "Victoria's Secret",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-love-spell.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Love Spell oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Peach",
+      "Cherry Blossom"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "White Lily"
+    ],
+    "baseNotes": [
+      "Tamarind",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-sugar-baby",
+    "name": "Sugar Baby (Perfume Oil)",
+    "brand": "Surrati",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-sugar-baby.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Sugar Baby oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Spun Sugar",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Caramel",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-pure-seduction",
+    "name": "Pure Seduction (Perfume Oil)",
+    "brand": "Victoria's Secret",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/catalog/049-perfumeoil.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Pure Seduction oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Red Plum",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-212-vip-man",
+    "name": "212 VIP Man (Perfume Oil)",
+    "brand": "Carolina Herrera",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-212-vip-man.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated 212 VIP Man oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Lime",
+      "Passionfruit",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Vodka",
+      "Gin",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Woody Notes"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-hugo-boss",
+    "name": "Hugo Boss (Perfume Oil)",
+    "brand": "Hugo Boss",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-hugo-boss.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Hugo Boss oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Apple",
+      "Citrus"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Clove"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Vanilla"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-one-million",
+    "name": "One Million (Perfume Oil)",
+    "brand": "Paco Rabanne",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-one-million.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated One Million oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Blood Mandarin",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Woody Notes"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-paris-hilton",
+    "name": "Paris Hilton (Perfume Oil)",
+    "brand": "Paris Hilton",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-paris-hilton.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Paris Hilton oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Melon",
+      "Peach",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Mimosa",
+      "Jasmine",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Ylang-Ylang"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-my-way",
+    "name": "My Way (Perfume Oil)",
+    "brand": "Giorgio Armani",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-my-way.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated My Way oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Indian Jasmine"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "White Musk",
+      "Cedar"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-pink-chiffon",
+    "name": "Pink Chiffon (Perfume Oil)",
+    "brand": "Bath & Body Works",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-pink-chiffon.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Pink Chiffon oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Pear",
+      "Peach",
+      "Wild Berries"
+    ],
+    "heartNotes": [
+      "Tiare Flower",
+      "Jasmine",
+      "Waterlily"
+    ],
+    "baseNotes": [
+      "Vanilla Orchid",
+      "Coconut Milk",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-creed-aventus",
+    "name": "Creed Aventus (Perfume Oil)",
+    "brand": "Creed",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-creed-aventus.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Creed Aventus oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Pineapple",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Birch",
+      "Patchouli",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Ambergris",
+      "Vanilla"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-oud-maracuja",
+    "name": "Oud Maracuja (Perfume Oil)",
+    "brand": "Maison Crivelli",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-oud-maracuja.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Oud Maracuja oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Passionfruit",
+      "Saffron",
+      "Turkish Rose"
+    ],
+    "heartNotes": [
+      "Oud",
+      "Patchouli",
+      "Benzoin"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Amber",
+      "Vanilla"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-mad-about-you",
+    "name": "Mad About You (Perfume Oil)",
+    "brand": "Bath & Body Works",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-mad-about-you.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Mad About You oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Black Currant",
+      "Strawberry"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Pink Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla Musk",
+      "Amber Wood"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-eden-juicy-apple",
+    "name": "Eden Juicy Apple (Perfume Oil)",
+    "brand": "Kayali",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-eden-juicy-apple.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Eden Juicy Apple oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Red Apple",
+      "Black Currant",
+      "Lychee"
+    ],
+    "heartNotes": [
+      "Wild Berries",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sugar",
+      "Amber"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-vanille-voyage",
+    "name": "Vanille Voyage (Perfume Oil)",
+    "brand": "Maison Asrar",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-vanille-voyage.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Vanille Voyage oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Caramel",
+      "Butter"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Jasmine",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-amouage-guidance-46",
+    "name": "Amouage Guidance 46 (Perfume Oil)",
+    "brand": "Amouage",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-amouage-guidance-46.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Amouage Guidance 46 oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Pear",
+      "Hazelnut",
+      "Frankincense"
+    ],
+    "heartNotes": [
+      "Osmanthus",
+      "Rose",
+      "Saffron",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Ambergris"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-bianco-latte",
+    "name": "Bianco Latte (Perfume Oil)",
+    "brand": "Giardini Di Toscana",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-bianco-latte.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Bianco Latte oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Caramel"
+    ],
+    "heartNotes": [
+      "Coumarin",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-i-want-choo",
+    "name": "I Want Choo (Perfume Oil)",
+    "brand": "Jimmy Choo",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-i-want-choo.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated I Want Choo oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Peach",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "Red Lily",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Benzoin"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-gucci-oud-intense",
+    "name": "Gucci Oud Intense (Perfume Oil)",
+    "brand": "Gucci",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-gucci-oud-intense.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Gucci Oud Intense oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Incense",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Oud"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Woody Notes"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-reef-33",
+    "name": "Reef 33 (Perfume Oil)",
+    "brand": "Reef Perfumes",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-reef-33.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Reef 33 oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Rosemary"
+    ],
+    "baseNotes": [
+      "Oud"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-happiness",
+    "name": "Happiness (Perfume Oil)",
+    "brand": "Scented by Carelle",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-happiness.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Happiness oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Bergamot",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "White Floral",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-blue-water",
+    "name": "Blue Water (Perfume Oil)",
+    "brand": "Davidoff",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-blue-water.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Blue Water oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Sea Water",
+      "Mint",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Jasmine",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-fruit-of-musk",
+    "name": "Fruit of Musk (Perfume Oil)",
+    "brand": "Montale",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-fruit-of-musk.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Fruit of Musk oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Mandarin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Strawberry",
+      "Raspberry",
+      "Blackberry",
+      "Rose"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-attraction",
+    "name": "Attraction (Perfume Oil)",
+    "brand": "Scented by Carelle",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-attraction.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Attraction oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Blackberry",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Musk",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Woody Notes"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-water-lily",
+    "name": "Water Lily (Perfume Oil)",
+    "brand": "Jo Malone",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "female",
+    "genderLabel": "Pour Femme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-water-lily.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Water Lily oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-ck-one",
+    "name": "CK One (Perfume Oil)",
+    "brand": "Calvin Klein",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-ck-one.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated CK One oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Lemon",
+      "Green Notes",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-elope",
+    "name": "Elope (Perfume Oil)",
+    "brand": "Scented by Carelle",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/catalog/049-perfumeoil.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Elope oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Mandarin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Woody Notes"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-chocolate",
+    "name": "Chocolate (Perfume Oil)",
+    "brand": "Scented by Carelle",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-chocolate.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Chocolate oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Dark Chocolate",
+      "Vanilla"
+    ],
+    "heartNotes": [
+      "Cacao",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-armani-black-code",
+    "name": "Armani Black Code (Perfume Oil)",
+    "brand": "Giorgio Armani",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-armani-black-code.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Armani Black Code oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Star Anise",
+      "Olive Blossom",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Tonka Bean",
+      "Tobacco"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-stronger-with-you",
+    "name": "Stronger With You (Perfume Oil)",
+    "brand": "Emporio Armani",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "male",
+    "genderLabel": "Pour Homme",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-stronger-with-you.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Stronger With You oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Cardamom",
+      "Pink Pepper",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Melon",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Chestnut",
+      "Amberwood"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
+    "isBestseller": false
+  },
+  {
+    "id": "oil-baccarat-rouge-540",
+    "name": "Baccarat Rouge 540 (Perfume Oil)",
+    "brand": "Maison Francis Kurkdjian",
+    "collection": "designer",
+    "collectionLabel": "Perfume Oil",
+    "category": "perfume-oil",
+    "gender": "unisex",
+    "genderLabel": "Unisex",
+    "concentration": "Concentrated Perfume Oil",
+    "price": 2000,
+    "sizes": [
+      "6ml",
+      "10ml",
+      "30ml",
+      "50ml",
+      "100ml"
+    ],
+    "priceOptions": {
+      "6ml": 2000,
+      "10ml": 4000,
+      "30ml": 10000,
+      "50ml": 15000,
+      "100ml": 25000
+    },
+    "image": "/images/perfume-oils/oil-baccarat-rouge-540.jpg",
+    "tagline": "Concentrated long-lasting perfume oil available in 6ml to 100ml.",
+    "description": "Pure concentrated Baccarat Rouge 540 oil. Choose your bottle size from 6ml (2,000 FCFA) up to 100ml (25,000 FCFA).",
+    "topNotes": [
+      "Saffron",
+      "Bitter Almond"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Woody Notes",
+      "Musk"
+    ],
+    "longevity": "12h+ Persistence",
+    "sillage": "Strong & Concentrated",
+    "bestFor": "All-Day Lasting Scent",
     "isBestseller": false
   }
 ];

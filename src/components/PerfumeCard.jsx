@@ -122,7 +122,7 @@ export default function PerfumeCard({ perfume, onAddToCart, onQuickView }) {
         )}
 
         {perfume.sizes.length > 1 && (
-          <div className="mt-2 flex items-center gap-2" aria-label="Choose bottle size">
+          <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1" aria-label="Choose bottle size">
             {perfume.sizes.map((size) => (
               <button
                 key={size}
