@@ -196,34 +196,6 @@ export const UPLOADED_PERFUMES = [
     "category": "shampoo-body"
   },
   {
-    "id": "catalog-011-billieeilish",
-    "name": "Billie Eilish",
-    "brand": "",
-    "collection": "designer",
-    "collectionLabel": "",
-    "gender": "unisex",
-    "genderLabel": "Unisex",
-    "concentration": "",
-    "price": 40000,
-    "sizes": [
-      "As pictured"
-    ],
-    "priceOptions": {
-      "As pictured": 40000
-    },
-    "image": "/images/catalog/011-billieeilish.jpg",
-    "tagline": "",
-    "description": "",
-    "topNotes": [],
-    "heartNotes": [],
-    "baseNotes": [],
-    "longevity": "",
-    "sillage": "",
-    "bestFor": "",
-    "isBestseller": false,
-    "category": "perfume"
-  },
-  {
     "id": "catalog-012-bodylotion",
     "name": "Body Lotion",
     "brand": "",
@@ -1628,19 +1600,19 @@ export const UPLOADED_PERFUMES = [
   },
   {
     "id": "new-eilish-edp",
-    "name": "Eilish Eau de Parfum",
-    "brand": "Billie Eilish",
+    "name": "Billie Eilish",
+    "brand": "Eilish Eau de Parfum",
     "collection": "designer",
     "collectionLabel": "Designer Import",
     "gender": "female",
     "genderLabel": "Pour Femme",
     "concentration": "Eau de Parfum",
-    "price": 35000,
+    "price": 40000,
     "sizes": [
       "100ml"
     ],
     "priceOptions": {
-      "100ml": 35000
+      "100ml": 40000
     },
     "image": "/images/new-products/eilish-box.jpg",
     "images": [
